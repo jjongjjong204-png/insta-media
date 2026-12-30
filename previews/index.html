@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@gemini_not_official — 3가지 모션 스타일 비교</title>
+  <style>
+    body { margin: 0; padding: 24px; background: #070b14; color: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+    h1 { text-align: center; font-size: 22px; margin: 0 0 8px; }
+    p.sub { text-align: center; color: #94a3b8; font-size: 14px; margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1100px; margin: 0 auto; }
+    .card { background: #111827; border: 1px solid #1e293b; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 700; color: #38bdf8; background: rgba(56,189,248,0.12); padding: 4px 10px; border-radius: 999px; width: fit-content; }
+    .title { font-size: 16px; font-weight: 700; margin: 0; }
+    .desc { font-size: 13px; color: #cbd5e1; margin: 0; line-height: 1.5; }
+    video { width: 100%; border-radius: 12px; background: #000; aspect-ratio: 9 / 16; }
+  </style>
+</head>
+<body>
+  <h1>@gemini_not_official — 3가지 모션 스타일 비교</h1>
+  <p class="sub">동일한 대본 · TTS · BGM(4d-006 영수증 수명)으로 렌더링한 3가지 스타일입니다.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="badge">STYLE 01 · OVERLAY</span>
+      <h2 class="title">1번: 정적 배경 + 코드 모션 오버레이</h2>
+      <p class="desc">2번 스타일 AI 배경을 흔들림 없이 고정하고, 우주 파티클 + 키네틱 자막 + TTS 실시간 오디오 파형만 얹은 방식</p>
+      <video controls playsinline preload="metadata" src="./demo_1_overlay.mp4"></video>
+    </div>
+    <div class="card">
+      <span class="badge">STYLE 02 · CODE MOTION</span>
+      <h2 class="title">2번: 100% 순수 코드 모션 그래픽</h2>
+      <p class="desc">AI 이미지 0장. 영수증 출력, -14분/+22분 바 그래프, 회전 시계, 팝업 선택 카드를 코드로 직접 그린 방식</p>
+      <video controls playsinline preload="metadata" src="./demo_2_code_motion.mp4"></video>
+    </div>
+    <div class="card">
+      <span class="badge">STYLE 03 · VECTOR PHYSICS</span>
+      <h2 class="title">3번: Manim / 물리·기하학 벡터 모션</h2>
+      <p class="desc">휘어지는 시공간 격자, 간섭 파동 함수, 리사주 궤도, 회전 기하학 만다라 등 3Blue1Brown 스타일 벡터 애니메이션</p>
+      <video controls playsinline preload="metadata" src="./demo_3_manim_physics.mp4"></video>
+    </div>
+  </div>
+</body>
+</html>
